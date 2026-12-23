@@ -1,0 +1,7 @@
+qiskit==2.6.3
+qiskit-aer==0.18.4
+matplotlib==3.11.2
+numpy==2.4.6
+python-pptx==1.0.2
+pylatexenc==2.11
+jupyter==1.1.1

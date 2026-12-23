@@ -1,0 +1,93 @@
+==============================================================================
+BB84 QUANTUM KEY DISTRIBUTION (QKD) - QISKIT SIMULATION RESULTS SUMMARY
+==============================================================================
+
+[secure_ideal] Secure Channel (Ideal, No Eve)
+  Qubits Transmitted (N)       : 1000
+  Eve Active                   : False
+  Channel Noise Model          : None (Ideal)
+  Basis-Matched (Sifted) Bits  : 490 (49.00%)
+  Basis Pair Breakdown         : {'Z-Z (Match)': 240, 'X-X (Match)': 250, 'Z-X (Mismatch)': 259, 'X-Z (Mismatch)': 251}
+  Checked Sample Bits (k)      : 245
+  Checked Sample Errors        : 0 / 245
+  Checked Sample QBER          : 0.00%
+  Full Sifted Key Errors       : 0 / 490
+  Full Sifted QBER             : 0.00%
+  Mismatched Basis Error Rate  : 50.20%
+  Distilled Secret Key Length  : 245 bits
+  Distilled Key QBER           : 0.00%
+  Detection Threshold          : 0.00%
+  Protocol Status              : SECURE - KEY ESTABLISHED
+
+[intercepted_ideal] Intercepted Channel (Eve Attack)
+  Qubits Transmitted (N)       : 1000
+  Eve Active                   : True
+  Channel Noise Model          : None (Ideal)
+  Basis-Matched (Sifted) Bits  : 490 (49.00%)
+  Basis Pair Breakdown         : {'Z-Z (Match)': 240, 'X-X (Match)': 250, 'Z-X (Mismatch)': 259, 'X-Z (Mismatch)': 251}
+  Checked Sample Bits (k)      : 245
+  Checked Sample Errors        : 58 / 245
+  Checked Sample QBER          : 23.67%
+  Full Sifted Key Errors       : 127 / 490
+  Full Sifted QBER             : 25.92%
+  Mismatched Basis Error Rate  : 48.82%
+  Distilled Secret Key Length  : 245 bits
+  Distilled Key QBER           : 28.16%
+  Detection Threshold          : 0.00%
+  Protocol Status              : COMPROMISED - ABORT KEY EXCHANGE
+  Eve Basis Match Rate         : 50.90%
+  Eve Accuracy on Sifted Bits  : 75.10%
+
+[secure_noisy] Noisy Channel (No Eve)
+  Qubits Transmitted (N)       : 1000
+  Eve Active                   : False
+  Channel Noise Model          : Depolarizing=3.0%, Readout=1.0%
+  Basis-Matched (Sifted) Bits  : 490 (49.00%)
+  Basis Pair Breakdown         : {'Z-Z (Match)': 240, 'X-X (Match)': 250, 'Z-X (Mismatch)': 259, 'X-Z (Mismatch)': 251}
+  Checked Sample Bits (k)      : 245
+  Checked Sample Errors        : 15 / 245
+  Checked Sample QBER          : 6.12%
+  Full Sifted Key Errors       : 24 / 490
+  Full Sifted QBER             : 4.90%
+  Mismatched Basis Error Rate  : 49.61%
+  Distilled Secret Key Length  : 245 bits
+  Distilled Key QBER           : 3.67%
+  Detection Threshold          : 11.00%
+  Protocol Status              : SECURE - KEY ESTABLISHED
+
+[intercepted_noisy] Noisy + Intercepted Channel (Eve Attack)
+  Qubits Transmitted (N)       : 1000
+  Eve Active                   : True
+  Channel Noise Model          : Depolarizing=3.0%, Readout=1.0%
+  Basis-Matched (Sifted) Bits  : 490 (49.00%)
+  Basis Pair Breakdown         : {'Z-Z (Match)': 240, 'X-X (Match)': 250, 'Z-X (Mismatch)': 259, 'X-Z (Mismatch)': 251}
+  Checked Sample Bits (k)      : 245
+  Checked Sample Errors        : 71 / 245
+  Checked Sample QBER          : 28.98%
+  Full Sifted Key Errors       : 136 / 490
+  Full Sifted QBER             : 27.76%
+  Mismatched Basis Error Rate  : 48.82%
+  Distilled Secret Key Length  : 245 bits
+  Distilled Key QBER           : 26.53%
+  Detection Threshold          : 11.00%
+  Protocol Status              : COMPROMISED - ABORT KEY EXCHANGE
+  Eve Basis Match Rate         : 50.90%
+  Eve Accuracy on Sifted Bits  : 73.06%
+
+------------------------------------------------------------------------------
+EAVESDROPPER DETECTION PROBABILITY (P = 1 - (3/4)^k)
+Intercepted Qiskit Pool: 1981 sifted bits, Pool Sifted QBER = 26.10%
+------------------------------------------------------------------------------
+Check Bits (k) |   Theoretical P(det) |  Empirical Qiskit P(det)
+             1 |              25.00% |                  25.20%
+             2 |              43.75% |                  48.60%
+             4 |              68.36% |                  70.60%
+             6 |              82.20% |                  83.80%
+             8 |              89.99% |                  90.80%
+            10 |              94.37% |                  96.00%
+            12 |              96.83% |                  96.70%
+            16 |              99.00% |                  99.60%
+            20 |              99.68% |                  99.70%
+            24 |              99.90% |                 100.00%
+            30 |              99.98% |                 100.00%
+==============================================================================
